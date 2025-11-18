@@ -1,0 +1,7 @@
+*.csv
+*.ipynb
+*.sh
+**/venv
+**/__pycache__
+clickhouse_data/*
+!clickhouse_data/.gitkeeper
